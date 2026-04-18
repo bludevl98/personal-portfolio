@@ -1,6 +1,7 @@
 {
     "files.exclude": {
         "**/.github": true,
-        "**/.sixth": true
+        "**/.sixth": true,
+        "**/.vscode": true
     }
 }
