@@ -1,27 +1,24 @@
 # Personal Portfolio
 
-A clean, responsive portfolio website designed to showcase projects, highlight testimonials, and provide an easy way for visitors to get in touch.
+A clean, responsive portfolio website designed to showcase projects, skills, and provide an easy way for visitors to get in touch.
 
 ---
 
 ## 🚀 Features
 
 - **Responsive Design** – Optimized for desktop, tablet, and mobile devices
-- **Project Showcase** – Highlight your best work with descriptions, images, and links
-- **Testimonials Section** – Display feedback from clients, colleagues, or collaborators
-- **Contact Form** – Allow visitors to reach out directly
-- **Modern UI/UX** – Clean layout with intuitive navigation
+- **Project Showcase** – Highlight your best work with descriptions and links
+- **Skills Display** – Showcase technical skills and tools
+- **Download Section** – Easy access to resume and certificates
+- **Modern UI/UX** – Clean layout with smooth animations and intuitive navigation
 
 ---
 
 ## 🛠️ Tech Stack
 
-> Customize this section based on your actual stack
-
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Framework (optional):** React / Vue / Next.js
-- **Styling:** Tailwind CSS / Bootstrap / Custom CSS
-- **Deployment:** GitHub Pages / Vercel / Netlify
+- **Frontend:** HTML5, CSS3
+- **Styling:** Custom CSS with CSS Variables
+- **Deployment:** Static hosting (GitHub Pages, Vercel, Netlify)
 
 ---
 
@@ -29,15 +26,16 @@ A clean, responsive portfolio website designed to showcase projects, highlight t
 
 ```
 personal-portfolio/
-│── public/             # Static assets
-│── src/                # Source files
-│   ├── components/     # Reusable UI components
-│   ├── pages/          # Page sections
-│   ├── assets/         # Images, icons
-│   └── styles/         # CSS or styling files
-│── index.html
-│── package.json
-│── README.md
+│── .git/                    # Git repository
+│── .sixth/                  # Sixth framework files
+│── .vscode/                 # VS Code settings
+│── images/                  # Images and assets
+│── index.html              # Main homepage
+│── styles.css              # Styling file
+│── LICENSE                 # License file
+│── README.md               # Documentation
+│── RECACHO-NCII.pdf        # NCII Certificate
+│── RECACHO-Resume&Cover-Letter.pdf # Resume and Cover Letter
 ```
 
 ---
@@ -51,32 +49,34 @@ personal-portfolio/
    cd personal-portfolio
    ```
 
-2. **Install dependencies**
+2. **Open the website**
+
+   Simply open `index.html` in your web browser, or serve it with a local server:
 
    ```bash
-   npm install
+   # Using Python (if available)
+   python -m http.server 8000
+
+   # Using Node.js (if available)
+   npx serve .
+
+   # Or just open index.html directly in your browser
    ```
 
-3. **Run the development server**
+3. **View the site**
 
-   ```bash
-   npm run dev
-   ```
-
-4. Open your browser and navigate to:
-
-   ```
-   http://localhost:3000
-   ```
+   Navigate to `http://localhost:8000` (or the appropriate URL for your server)
 
 ---
 
 ## 📸 Customization
 
-- Update **projects** in the projects section
-- Replace **profile information** (name, bio, social links)
-- Add your own **testimonials**
-- Configure the **contact form** (e.g., EmailJS, backend API, or form service)
+- Update **personal information** in `index.html` (name, bio, contact details)
+- Replace the **profile image** in the `images/` folder
+- Modify **projects** in the projects section with your own work
+- Update **skills** to reflect your technical expertise
+- Customize **colors and styling** in `styles.css` using CSS variables
+- Replace resume and certificate files with your own documents
 
 ---
 
@@ -84,15 +84,15 @@ personal-portfolio/
 
 If you'd like to connect, feel free to reach out:
 
-- Email: [your-email@example.com](mailto:your-email@example.com)
-- LinkedIn: https://linkedin.com/in/your-profile
-- GitHub: https://github.com/your-username
+- Email: [bwolfxoverstreet@gmail.com](mailto:bwolfxoverstreet@gmail.com)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/arecacho/)
+- GitHub: [Your GitHub Profile](https://github.com/bludevl98/)
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License** – feel free to use and modify it for your own portfolio.
+This project is licensed under the **Apache license 2.0** – feel free to use and modify it for your own portfolio.
 
 ---
 
