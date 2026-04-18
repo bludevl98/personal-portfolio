@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="description"
+      content="Personal portfolio of Anthony Clint Aquino Recacho, a front-end developer specializing in modern web technologies."
+    />
+    <meta
+      name="keywords"
+      content="portfolio, web developer, front-end, HTML, CSS, JavaScript, React"
+    />
+    <meta name="author" content="Anthony Clint Aquino Recacho" />
+    <title>Anthony Clint Aquino Recacho - Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="sr-only">Skip to main content</a>
+    <main id="main">
+      <header role="banner">
+        <div class="hero" itemscope itemtype="http://schema.org/Person">
+          <figure class="hero-figure">
+            <img
+              src="images/profile.jpg"
+              alt="Profile picture of Anthony Clint Aquino Recacho"
+              width="280"
+              height="280"
+              itemprop="image"
+            />
+          </figure>
+          <div>
+            <p>Hi, I'm</p>
+            <h1 itemprop="name">Anthony Clint Aquino Recacho</h1>
+            <p itemprop="description">
+              I build modern, accessible websites and web apps with a focus on
+              clean design, fast performance, and smooth user experiences.
+            </p>
+            <div class="buttons">
+              <a class="button" href="#projects">View Projects</a>
+              <a class="button secondary" href="#contact">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">Career Objective</h2>
+        <p>
+          Dedicated and customer-focused professional seeking a position where I
+          can leverage strong communication skills, problem-solving abilities,
+          and customer service experience to provide high-quality support and
+          enhance customer satisfaction.
+        </p>
+      </section>
+
+      <section id="downloads" aria-labelledby="downloads-heading">
+        <h2 id="downloads-heading">Downloads</h2>
+        <div class="buttons">
+          <a
+            class="button secondary"
+            href="RECACHO-Resume&amp;Cover-Letter.pdf"
+            download="Anthony-Clint-Aquino-Resume.pdf"
+            >Download Resume</a
+          >
+          <a
+            class="button secondary"
+            href="RECACHO-NCII.pdf"
+            download="RECACHO-NCII.pdf"
+            >Download NCII Certificate</a
+          >
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Frontend</h3>
+            <ul class="skills-list">
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript / TypeScript</li>
+              <li>React</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Tools</h3>
+            <ul class="skills-list">
+              <li>Git & GitHub</li>
+              <li>Figma</li>
+              <li>VS Code</li>
+              <li>Vite / Webpack</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="grid grid-2">
+          <article
+            class="card"
+            itemscope
+            itemtype="http://schema.org/CreativeWork"
+          >
+            <h3 itemprop="name">Portfolio Website</h3>
+            <p itemprop="description">
+              A clean, responsive portfolio site with project highlights,
+              testimonials, and a contact form.
+            </p>
+            <a
+              class="project-link"
+              href="https://github.com/bludevl98/personal-portfolio"
+              aria-label="View the Portfolio Website project"
+              >View Project</a
+            >
+          </article>
+          <article
+            class="card"
+            itemscope
+            itemtype="http://schema.org/CreativeWork"
+          >
+            <h3 itemprop="name">Task Manager App</h3>
+            <p itemprop="description">
+              A productivity app built with React and local storage for task
+              tracking and reminders.
+            </p>
+            <a
+              class="project-link"
+              href="https://github.com/bludevl98/task-manager-app"
+              aria-label="View the Task Manager App project"
+              >View Project</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <div class="card">
+          <p>
+            Interested in working together? Send me a note and let's talk about
+            your next project.
+          </p>
+          <p>
+            Email:
+            <a
+              class="project-link"
+              href="mailto:bwolfxoverstreet@gmail.com"
+              itemprop="email"
+              >bwolfxoverstreet@gmail.com</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <footer role="contentinfo">
+        <p>
+          &copy; <time datetime="2026">2026</time>
+          <span itemprop="name">Anthony Clint Aquino Recacho</span>. Built with
+          HTML and CSS.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
