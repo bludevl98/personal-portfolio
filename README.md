@@ -26,16 +26,14 @@ A clean, responsive portfolio website designed to showcase projects, skills, and
 
 ```
 personal-portfolio/
-│── .git/                    # Git repository
-│── .sixth/                  # Sixth framework files
-│── .vscode/                 # VS Code settings
-│── images/                  # Images and assets
-│── index.html              # Main homepage
-│── styles.css              # Styling file
-│── LICENSE                 # License file
-│── README.md               # Documentation
-│── RECACHO-NCII.pdf        # NCII Certificate
-│── RECACHO-Resume&Cover-Letter.pdf # Resume and Cover Letter
+│── images/
+│   └── profile.jpg    # Profile picture
+│── index.html         # Main homepage
+│── LICENSE            # License file
+│── README.md          # Project documentation
+│── RECACHO-NCII.pdf   # NCII Certificate
+│── RECACHO-Resume&Cover-Letter.pdf   # Resume and Cover Letter
+│── styles.css         # Styling file
 ```
 
 ---
@@ -85,8 +83,8 @@ personal-portfolio/
 If you'd like to connect, feel free to reach out:
 
 - Email: [bwolfxoverstreet@gmail.com](mailto:bwolfxoverstreet@gmail.com)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/arecacho/)
-- GitHub: [Your GitHub Profile](https://github.com/bludevl98/)
+- LinkedIn: [Anthony Clint Aquino Recacho](https://www.linkedin.com/in/arecacho/)
+- GitHub: [bludevl98](https://github.com/bludevl98/)
 
 ---
 
